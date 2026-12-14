@@ -1,0 +1,7 @@
+# Nothing secret belongs in this project, but keep these out of GitHub anyway
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
