@@ -8,8 +8,8 @@
    NEVER paste the "service_role" or "secret" key here. This file is public.
    ===================================================================== */
 const NW_CONFIG = {
-  SUPABASE_URL: 'PASTE_YOUR_SUPABASE_PROJECT_URL_HERE',
-  SUPABASE_PUBLISHABLE_KEY: 'PASTE_YOUR_PUBLISHABLE_OR_ANON_KEY_HERE'
+  SUPABASE_URL: 'https://gfironqrwumlbmikoaug.supabase.co',
+  SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_sESVM1MqBKInShpi4hIoAA_r-l6Yvjv'
 };
 
 const NW_CONFIGURED =
