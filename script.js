@@ -177,7 +177,7 @@ const NW = (() => {
     $('#site-footer').innerHTML = h`<div class="wrap"><div class="fgrid">
       <div><img src="images/logo.webp" alt="" width="90" height="90" style="border-radius:50%;margin-bottom:10px"><h4>${biz('business_name', 'NOOLIZHAI WORKS')}</h4><p class="small">${biz('tagline', 'An Exclusive Handloom Saree Store')}</p></div>
       <div><h4>Shop</h4><ul>${S.cats.slice(0, 6).map(c => h`<li><a href="#/collections/${c.slug}">${c.name}</a></li>`)}<li><a href="#/collections">All collections</a></li></ul></div>
-      <div><h4>Explore</h4><ul><li><a href="#/customise">Customise your saree</a></li><li><a href="#/natural-dye">Natural dye</a></li><li><a href="#/our-story">Our story</a></li><li><a href="#/account">My account</a></li><li><a href="#/contact">Contact</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="#/customise">Customise Your Saree</a></li><li><a href="#/natural-dye">Natural dye</a></li><li><a href="#/our-story">Our story</a></li><li><a href="#/account">My account</a></li><li><a href="#/contact">Contact</a></li></ul></div>
       <div><h4>Contact</h4><ul><li><a href="mailto:${e}">${e}</a></li><li><a href="tel:${tel}">${ph}</a></li>${wa ? h`<li><a href="${wa}" target="_blank" rel="noopener">WhatsApp us</a></li>` : ''}</ul></div></div>
       <div class="copy">© ${new Date().getFullYear()} ${biz('business_name', 'NOOLIZHAI WORKS')}. All rights reserved. <a href="#/admin/login">Staff login</a></div></div>`.s;
     const a = $('#acct-link'); a.textContent = S.user ? (S.profile?.full_name?.split(' ')[0] || 'Account') : 'Sign in';
@@ -210,19 +210,19 @@ const NW = (() => {
       ${video ? h`<video class="bg" autoplay muted loop playsinline poster="images/hero.webp" aria-hidden="true"><source src="${video}"></video>` : h`<img class="bg" src="images/hero.webp" alt="A burgundy and gold handloom saree on a wooden loom">`}
       <div class="inner"><p class="eyebrow" style="color:var(--gold-2)">Noolizhai Works</p><h1>Threads of Tradition. Woven for Generations.</h1>
         <p>Discover the beauty of authentic Indian textiles, where heritage craftsmanship meets timeless elegance.</p>
-        <div class="row"><a class="btn gold" href="#/collections">Explore collections</a><a class="btn ghost" style="color:#fff;border-color:#fff" href="#/customise">Customise your saree</a></div></div>
+        <div class="row"><a class="btn gold" href="#/collections">Explore collections</a><a class="btn ghost" style="color:#fff;border-color:#fff" href="#/customise">Customise Your Saree</a></div></div>
     </section>
     <section class="section"><div class="wrap"><p class="eyebrow">Collections</p><h2>Explore our collections</h2>
       ${S.cats.length ? h`<div class="tiles">${S.cats.slice(0, 6).map(catTile)}</div><p style="margin-top:22px"><a class="btn ghost" href="#/collections">All collections</a></p>` : empty('Collections will appear here soon.')}</div></section>
     <section class="section paper"><div class="wrap"><p class="eyebrow">Featured</p><h2>Featured products</h2>${placeholder || productGrid(featured.length ? featured : fresh, 'Our first pieces are being prepared.')}</div></section>
-    <section class="section dark"><div class="wrap split"><div><p class="eyebrow">Craftsmanship</p><h2>Handloom, made by hand</h2><p>${biz('craftsmanship_text')}</p><a class="btn gold" href="#/our-story">Our story</a></div>
-      <div><h3>Authentic Handloom Product</h3><p>Eligible handloom pieces carry the official Handloom Mark, shown only after we have verified them. It is never shown on powerloom products.</p></div></div></section>
-    <section class="section"><div class="wrap split"><div><p class="eyebrow">Made for you</p><h2>Customise your saree</h2><p>Choose the material, colour, design, zari and weaving. Watch a folded saree unfold in a 3D preview. We review your request and send a quotation. Nothing is charged until you accept.</p><a class="btn" href="#/customise">Start customising</a></div>
+    <section class="section dark"><div class="wrap split"><div><p class="eyebrow">Craftsmanship</p><h2>Handwoven, made with care</h2><p>${biz('craftsmanship_text')}</p><a class="btn gold" href="#/our-story">Our story</a></div>
+      <div><h3>Authentic Handloom Products</h3><p>Eligible handloom pieces carry the official Handloom Mark, shown only after we have verified them. It is never shown on powerloom products.</p></div></div></section>
+    <section class="section"><div class="wrap split"><div><p class="eyebrow">Made for you</p><h2>Customise Your Saree</h2><p>Choose your material, colour, design, zari and weaving style. Watch your saree unfold in a 3D preview. We review your request and send a quotation. No payment is required until you approve the quotation.</p><a class="btn" href="#/customise">Start customising</a></div>
       <div class="panel"><h3>New: 3D preview</h3><p class="small">An illustrative preview of your colour, border and zari. Powerloom orders start at 100 sarees.</p></div></div></section>
-    <section class="section leaf"><div class="wrap split"><div><p class="eyebrow" style="color:var(--gold-2)">Natural dye</p><h2>Colour from natural sources</h2><p>Shades from natural dyes vary with the dye materials, the fibre and the process, and not every colour can be achieved. Tell us what you have in mind and we will tell you honestly what is possible.</p><a class="btn gold" href="#/natural-dye">Explore natural dye</a></div><div></div></div></section>
+    <section class="section leaf"><div class="wrap split"><div><p class="eyebrow" style="color:var(--gold-2)">Natural dye</p><h2>Colour from natural sources</h2><p>Natural dye shades vary depending on the dye materials, fibre and dyeing process, and not every colour can be achieved. Tell us what you have in mind and we will tell you honestly what is possible.</p><a class="btn gold" href="#/natural-dye">Explore natural dye</a></div><div></div></div></section>
     ${hand.length ? h`<section class="section"><div class="wrap"><p class="eyebrow">Verified</p><h2>Featured handloom products</h2>${productGrid(hand)}</div></section>` : ''}
     ${testi.length ? h`<section class="section paper"><div class="wrap"><h2>What customers say</h2><div class="tiles">${testi.map(t => h`<blockquote style="margin:0" class="panel"><p>“${t.body}”</p><footer class="small muted">${t.author}${t.location ? ', ' + t.location : ''}</footer></blockquote>`)}</div></div></section>` : ''}
-    <section class="section"><div class="wrap split"><div><h2>Stay in touch</h2><p>New arrivals and stories from the loom, by email. No spam.</p>
+    <section class="section"><div class="wrap split"><div><h2>Stay in touch</h2><p>Receive new arrivals and stories from the loom directly in your inbox. No spam.</p>
       <form id="news" class="row" style="flex-wrap:nowrap"><label class="hide" for="nm">Email</label><input id="nm" type="email" required placeholder="Your email" autocomplete="email"><button class="btn">Subscribe</button></form><p class="form-msg small" id="news-msg"></p></div>
       <div><h2>Contact</h2><p><a href="mailto:${e}">${e}</a><br><a href="tel:${ph.replace(/[^\d+]/g, '')}">${ph}</a></p><a class="btn ghost" href="#/contact">Contact us</a></div></div></section>`;
   }
@@ -468,7 +468,7 @@ const NW = (() => {
   route('/our-story', async () => {
     setMeta('Our story');
     render(h`<section class="section"><div class="wrap" style="max-width:760px"><p class="eyebrow">Our story</p><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Noolizhai Works</h1><p style="font-size:1.15rem">${biz('story_text')}</p><h2>Craftsmanship</h2><p>${biz('craftsmanship_text')}</p>
-      <h2>The Handloom Mark</h2><p>The Handloom Mark is an official mark of the Government of India that identifies genuine handloom products. We display it only on products that we have verified as eligible, and never on powerloom products.</p><a class="btn" href="#/collections">Explore collections</a></div></section>`);
+      <h2>The Handloom Mark</h2><p>The Handloom Mark is an official mark of the Government of India that identifies genuine handloom products. We display it only on products that we have verified as eligible, and never on powerloom products.</p><h2>Our Leadership</h2><div class="tiles" style="margin:18px 0 30px"><div class="panel"><h3>Karthik Balaji A V</h3><p class="small muted">Founder and Director</p></div><div class="panel"><h3>Venkateswaran A</h3><p class="small muted">Managing Director and CEO</p></div><div class="panel"><h3>Latha V</h3><p class="small muted">Chairperson</p></div></div><a class="btn" href="#/collections">Explore collections</a></div></section>`);
   });
   route('/contact', async () => {
     setMeta('Contact');
@@ -481,13 +481,13 @@ const NW = (() => {
 
   /* ================= CUSTOMISE YOUR SAREE ================= */
   route('/customise', async (p, q, live) => {
-    setMeta('Customise your saree', 'Choose material, colour, design and zari, preview in 3D and send an enquiry.');
+    setMeta('Customise Your Saree', 'Choose material, colour, design and zari, preview in 3D and send an enquiry.');
     if (!DB.configured) return render(dbMissing());
     const [mats, colours, designs, zaris, opts] = await Promise.all(['materials', 'colours', 'designs', 'zari_options', 'customisation_options'].map(t => DB.lookup(t))); if (!live()) return;
     const st = { step: 0, material: '', colour: { name: 'Maroon', hex: '#800000' }, customColour: '', design: designs[0]?.name || 'Traditional', zari: zaris[0]?.name || 'Normal', dye: false, dyeColour: '', dyeShade: '', options: [], imprintText: '', weaving: 'handloom', qty: 1, name: S.profile?.full_name || '', email: S.user?.email || '', mobile: S.profile?.mobile || '', notes: '' };
     const STEPS = ['Material', 'Colour', 'Design', 'Zari', 'Natural dye', 'Imprinting', 'Weaving', 'Quantity', 'Summary'];
     const zariHex = () => (zaris.find(z => z.name === st.zari)?.hex) || '#d4af37';
-    render(h`<section class="section tight"><div class="wrap"><p class="eyebrow">Made for you</p><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Customise your saree</h1><p class="muted">This is an enquiry, not a paid order. We review it, send a quotation and only then confirm an order with you.</p>
+    render(h`<section class="section tight"><div class="wrap"><p class="eyebrow">Made for you</p><h1 style="font-size:clamp(2.4rem,6vw,4rem)">Customise Your Saree</h1><p class="muted">This is an enquiry, not a paid order. We review it, send a quotation and only then confirm an order with you.</p>
       <div class="split" style="margin-top:20px"><div><ol class="steps" id="steps">${STEPS.map((s, i) => h`<li>${i + 1}. ${s}</li>`)}</ol><div id="stepbox"></div></div>
       <div style="position:sticky;top:84px"><h3>3D preview</h3><div class="viz" id="viz" role="img" aria-label="3D preview of your saree"><p class="small muted" style="padding:20px">Loading 3D preview…</p></div><div class="viz-controls" id="vizc"></div></div></div></div></section>`);
     let viz = null; const colourRef = {};
@@ -583,6 +583,3 @@ const NW = (() => {
   return { start, refresh, S, h, raw, esc, $, $$, money, fmtDate, label, toast, modal, confirmBox, busy, route, render, go, router, DBX: null, biz, slugify, store, colourPicker, setMeta, requireLogin, stageName, STAGES, waLink, notFound, wait };
 })();
 window.NW = NW;
-
-
- 
