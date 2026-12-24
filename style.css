@@ -73,13 +73,13 @@ textarea{min-height:96px;resize:vertical}
 .page-head{padding:56px 0 24px}
 
 /* hero */
-.hero{position:relative;background:var(--ink);color:var(--ivory);min-height:min(88vh,760px);display:flex;align-items:flex-end;overflow:hidden}
-.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(30,10,14,.82) 0%,rgba(30,10,14,.25) 55%,rgba(30,10,14,.05) 100%)}
-.hero .inner{position:relative;z-index:2;padding:80px 20px 56px;max-width:var(--max);margin:0 auto;width:100%}
-.hero h1{color:#fff;max-width:14ch;text-shadow:0 2px 24px rgba(0,0,0,.4)}
+.hero{position:relative;background:var(--ink);color:var(--ivory);display:block;overflow:hidden}
+.hero .bg{display:block;position:static;width:100%;height:auto;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%)}
+.hero::after{display:none}
+.hero .inner{position:relative;z-index:2;padding:8px 20px 64px;max-width:var(--max);margin:-24px auto 0;width:100%}
+.hero h1{color:#fff;max-width:22ch;text-shadow:0 2px 24px rgba(0,0,0,.4)}
 .hero p{max-width:46ch;font-size:1.15rem;margin-bottom:1.6rem}
-@media(max-width:640px){.hero{min-height:620px}.hero h1{font-size:2.7rem}}
+@media(max-width:640px){.hero h1{font-size:2.7rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
 
 /* tiles and cards */
@@ -196,7 +196,16 @@ dl.specs{display:grid;grid-template-columns:max-content 1fr;gap:6px 22px;margin:
 .bars{display:flex;align-items:flex-end;gap:3px;height:150px;border-bottom:1px solid var(--ink);padding-top:10px}
 .bars div{flex:1;background:var(--wine);min-height:2px;position:relative}.bars div:hover::after{content:attr(data-tip);position:absolute;bottom:100%;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;font-size:.7rem;padding:2px 6px;white-space:nowrap}
 .hbar{display:flex;align-items:center;gap:10px;margin:5px 0;font-size:.88rem}.hbar i{display:block;height:14px;background:var(--gold)}
-/* =====================================================================
-   NOOLIZHAI WORKS | style.css
-   Fusion luxury: burgundy, ivory, antique gold, charcoal, earth tones.
-   ===================================================================== */
+.imgrow{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}.imgrow figure{margin:0;width:100px}.imgrow img{width:100px;height:130px;object-fit:cover}
+.imgrow figcaption{display:flex;gap:4px;justify-content:center}.imgrow figcaption button{font-size:.8rem;padding:2px 6px;cursor:pointer}
+@media(max-width:860px){.admin{grid-template-columns:1fr}.admin-nav{position:static;flex-direction:row;overflow-x:auto}.admin-nav a{white-space:nowrap;border-bottom:0;border-left:0;border-bottom:3px solid transparent}.admin-nav a.on{border-bottom-color:var(--wine)}}
+
+/* custom saree price estimate */
+.opt .pr{display:inline-block;margin-left:8px;font-style:normal;font-size:.85rem;color:var(--gold);font-weight:500;letter-spacing:.02em}
+.pricebox{margin-top:18px;padding:16px 18px;border:1px solid var(--line);background:var(--paper)}
+.pricebox h3{margin:0 0 8px}
+.pricelines{list-style:none;margin:0 0 8px;padding:0}
+.pricelines li,.priceline{display:flex;justify-content:space-between;gap:14px;padding:5px 0;border-bottom:1px solid rgba(168,129,58,.2);font-size:.95rem}
+.priceline.total{border-bottom:0;padding-top:10px;font-size:1.05rem}
+.priceline.total strong{font-size:1.3rem;color:var(--wine)}
+.table.pricing td{vertical-align:middle}
